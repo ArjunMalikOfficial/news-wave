@@ -1,0 +1,227 @@
+{
+  "status": "ok",
+  "totalResults": 34,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Lisa Kailai Han",
+      "title": "S&P 500 futures rise after Meta and Microsoft post quarterly beats: Live updates - CNBC",
+      "description": "Tech giants Meta Platforms and Microsoft reported solid quarterly results Wednesday afternoon. Shares of both companies jumped in extended trading.",
+      "url": "https://www.cnbc.com/2025/07/30/stock-market-today-live-updates.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108179347-17539056922025-07-30t195104z_282513745_rc26xfamrp6b_rtrmadp_0_usa-stocks.jpeg?v=1753905797&w=1920&h=1080",
+      "publishedAt": "2025-07-31T07:28:00Z",
+      "content": "S&amp;P 500 futures and Nasdaq 100 futures rose on Thursday morning following solid earnings reports from tech giants Microsoft and Meta Platforms.\r\nS&amp;P 500 futures jumped 0.9%, and Nasdaq 100 fu… [+2707 chars]"
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": "Katia Dmitrieva",
+      "title": "Trump Unleashes a Flurry of Trade Surprises on Eve of Deadline - Bloomberg.com",
+      "description": "Donald Trump unleashed a series of tariff deals and demands on the eve of his Friday deadline, including surprises on India and copper as the US president attempts to create a new global trade order.",
+      "url": "https://www.bloomberg.com/news/articles/2025-07-31/trump-unleashes-flurry-of-tariff-deal-surprises-on-eve-of-trade-deadline",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihe5pvmJ6r1M/v0/1200x800.jpg",
+      "publishedAt": "2025-07-31T05:40:00Z",
+      "content": "Donald Trump unleashed a series of tariff deals and demands on the eve of his Friday deadline, including surprises on India and copper as the US president attempts to create a new global trade order.… [+241 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "Ford says Trump tariffs to cost it $2bn this year - BBC",
+      "description": "It is the latest indication of the impact of US President Donald Trump's tariffs on big American firms.",
+      "url": "https://www.bbc.com/news/articles/cn47v5gj1nvo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/c451/live/e91e8270-6dbe-11f0-85b8-89994570494b.jpg",
+      "publishedAt": "2025-07-31T02:49:49Z",
+      "content": "Motor industry giant Ford says it expects tariffs to cost it about $2bn (£1.5bn) this year, which is more than previously expected, despite building most of its cars in America.\r\nThe company says it … [+1525 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "How Trump's tariffs are already impacting Americans - BBC",
+      "description": "The US is seeing increased tariffs income, but there are signs of some countries diverting trade from America.",
+      "url": "https://www.bbc.com/news/articles/cr5rm7v5166o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/3eb1/live/a5957e90-6d29-11f0-af20-030418be2ca5.jpg",
+      "publishedAt": "2025-07-31T00:31:33Z",
+      "content": "Ben Chu, Daniel Wainwright &amp; Phil Leake\r\nDonald Trump has delivered a profound shock to the global trading system since returning to the White House.\r\nThe US president announced on 2 April, so-ca… [+7021 chars]"
+    },
+    {
+      "source": {
+        "id": "axios",
+        "name": "Axios"
+      },
+      "author": "Emily Peck",
+      "title": "Trump administration rolls out new Social Security hurdles, then says they're optional - Axios",
+      "description": "The policy would have forced millions more to travel to field offices to change their address or obtain a tax form.",
+      "url": "https://www.axios.com/2025/07/30/social-security-trump-phone-service",
+      "urlToImage": "https://images.axios.com/6y_ZgxrmRYHjG05rb1ZX7pvspdA=/1366x768/smart/2025/05/20/150523-1747753523034.jpg",
+      "publishedAt": "2025-07-31T00:11:05Z",
+      "content": "The Trump administration quietly rushed through a major change to Social Security's phone service policy, but after advocates for the elderly expressed concerns, the agency that oversees the program … [+2942 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MarketWatch"
+      },
+      "author": "MarketWatch",
+      "title": "Figma prices IPO at $33 a share, raising $1.2 billion - MarketWatch",
+      "description": null,
+      "url": "https://www.marketwatch.com/story/figma-prices-ipo-at-33-a-share-raising-1-2-billion-b8df6eca",
+      "urlToImage": null,
+      "publishedAt": "2025-07-30T23:58:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Sarah Perez",
+      "title": "Zuckerberg says people without AI glasses will be at a disadvantage in the future - TechCrunch",
+      "description": "Mark Zuckerberg really believes AI glasses will be the ideal way to blend the physical and digital worlds together.",
+      "url": "https://techcrunch.com/2025/07/30/zuckerberg-says-people-without-ai-glasses-will-be-at-a-disadvantage-in-the-future/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2024/09/zuck-meta.png?w=1200",
+      "publishedAt": "2025-07-30T22:47:30Z",
+      "content": "Echoing sentiments shared in his “superintelligence”-focused blog post this morning, Meta CEO Mark Zuckerberg expanded on his bullish ideas that glasses will be the primary way users interact with AI… [+2935 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Barron's"
+      },
+      "author": "Barron's",
+      "title": "Microsoft Stock Surges 7% After Earnings, Heads to $4T Market Cap. What Blew Investors Away. - Barron's",
+      "description": null,
+      "url": "https://www.barrons.com/articles/microsoft-earnings-stock-price-8b30c578",
+      "urlToImage": null,
+      "publishedAt": "2025-07-30T22:39:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Ben Weiss",
+      "title": "Robinhood ‘hulk smashes’ earnings as push to diversify revenue pays off - Fortune",
+      "description": "The online brokerage saw its quarter-over-quarter revenue jump almost 7%, despite lagging crypto revenue.",
+      "url": "https://fortune.com/crypto/2025/07/30/robinhood-second-quarter-earnings-hulk-smash-diversification/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2025/07/GettyImages-2223459607-e1753913050834.jpg?resize=1200,600",
+      "publishedAt": "2025-07-30T22:21:00Z",
+      "content": "The online brokerage Robinhood soared past analysts expectations Wednesday when it posted strong financials for the second quarter. It reported a 7% quarter-over-quarter increase in revenue to $989 m… [+2183 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Ashley Stewart",
+      "title": "Microsoft CFO calls for 'intensity' in an internal memo, after blowout earnings - Business Insider",
+      "description": "Microsoft reported a $27 billion quarterly profit, after cutting thousands of jobs. The CFO is keeping up the pressure.",
+      "url": "https://www.businessinsider.com/microsofts-cfo-intensity-internal-earnings-memo",
+      "urlToImage": "https://i.insider.com/688a881f85e81483682efd50?width=1200&format=jpeg",
+      "publishedAt": "2025-07-30T21:53:00Z",
+      "content": "Microsoft employees should strap in for another year of \"intensity,\" according to the software giant's top finance executive.\r\nChief Financial Officer Amy Hood sent an email to employees on Wednesday… [+2297 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "Trump order ends global tariff exemption for low-cost goods - BBC",
+      "description": "The de minimis exemption had allowed goods valued at $800 or less to enter the US without paying any tariffs.",
+      "url": "https://www.bbc.com/news/articles/c939q47xlleo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/0a4c/live/450f07a0-6d8b-11f0-814c-770da2a1111a.jpg",
+      "publishedAt": "2025-07-30T21:47:06Z",
+      "content": "US President Donald Trump signed an executive order ending a global tariff exemption used by shoppers of low-cost goods.\r\nThe order, signed on Wednesday, comes into force on 29 August and broadens ea… [+1891 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news",
+        "name": "ABC News"
+      },
+      "author": "ABC News",
+      "title": "High Noon voluntarily recalls some vodka seltzer drinks that were mislabeled as Celsius energy drinks - ABC News",
+      "description": null,
+      "url": "https://abcnews.go.com/GMA/Food/high-noon-voluntarily-recalls-vodka-seltzer-drinks-mislabeled/story?id\\\\u003d124205093",
+      "urlToImage": null,
+      "publishedAt": "2025-07-30T21:23:04Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": "Josh Wingrove, Olga Kharif",
+      "title": "Trump Crypto Group Offers Proposals to Boost Digital Finance - Bloomberg.com",
+      "description": "A group charged by President Donald Trump with recommending policies on crypto markets called on federal regulators to use their authority to provide more clear rules on the trading of digital assets and ease the adoption of new financial products in a report…",
+      "url": "https://www.bloomberg.com/news/articles/2025-07-30/trump-crypto-group-unveils-proposals-to-boost-digital-finance",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iAt1Zpxskwys/v1/1200x800.jpg",
+      "publishedAt": "2025-07-30T21:12:09Z",
+      "content": "A group charged by President Donald Trump with recommending policies on crypto markets called on federal regulators to use their authority to provide more clear rules on the trading of digital assets… [+341 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Kif Leswing",
+      "title": "Qualcomm beats on earnings, highlights growth in Meta smartglasses - CNBC",
+      "description": "Qualcomm reported fiscal third-quarter earnings on Wednesday that beat Wall Street expectations and provided a stronger-than-expected guidance.",
+      "url": "https://www.cnbc.com/2025/07/30/qualcomm-qcom-earnings-q3-2025.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108139038-1746043403612-gettyimages-2183694537-DSC_1318.jpeg?v=1753904991&w=1920&h=1080",
+      "publishedAt": "2025-07-30T20:18:37Z",
+      "content": "Cristiano Amon, CEO &amp; President, Qualcomm, on Centre Stage during day one of Web Summit 2024 at the MEO Arena in Lisbon, Portugal. \r\nQualcomm reported fiscal third-quarter earnings on Wednesday t… [+4063 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Investor's Business Daily"
+      },
+      "author": null,
+      "title": "These Stocks Respond As Copper Prices Tank After Trump Orders Tariffs On Imports - Investor's Business Daily",
+      "description": "Copper prices declined around 20% Wednesday.",
+      "url": "https://www.investors.com/news/copper-prices-tank-trump-import-tariffs-stock-market-responds/",
+      "urlToImage": "https://www.investors.com/wp-content/uploads/2025/06/Stock-TrumpSternScowl-01-shutt.jpg",
+      "publishedAt": "2025-07-30T19:44:00Z",
+      "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Barron's"
+      },
+      "author": "Barron's",
+      "title": "7 Jobs Most at Risk from AI Disruption, Microsoft Says - Barron's",
+      "description": null,
+      "url": "https://www.barrons.com/articles/7-jobs-disrupted-ai-microsoft-barrons-tech-04482a72",
+      "urlToImage": null,
+      "publishedAt": "2025-07-30T19:04:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Rebecca Szkutak",
+      "title": "Palo Alto Networks agrees to buy CyberArk for $25 billion - TechCrunch",
+      "description": "The cybersecurity giant is getting into identity security with its acquisition of CyberArk, which is one of the biggest cybersecurity deals of the year so far.",
+      "url": "https://techcrunch.com/2025/07/30/palo-alto-networks-agrees-to-buy-cyberark-for-25-billion/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+      "publishedAt": "2025-07-30T18:38:29Z",
+      "content": "Cybersecurity giant Palo Alto Networks announced on Wednesday its intent to acquire identity management and security company CyberArk for $25 billion. The deal, a mix of cash and stock, marks Palo Al… [+822 chars]"
+    }
+  ]
+}
